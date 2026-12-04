@@ -18,6 +18,8 @@ The project aims to support early disease identification, improve crop health mo
 - Explore the role of Artificial Intelligence in precision agriculture.
 - Provide a simple and accessible approach to preliminary plant health assessment.
 
+DataSet link: https://www.kaggle.com/datasets/abdallahalidev/plantvillage-dataset
+
 ⚙️ Technical Implementation
 
 The project follows an image classification pipeline:
